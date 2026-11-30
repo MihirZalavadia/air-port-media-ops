@@ -209,7 +209,7 @@ const team = [
     {
         name: "Mukesh Patel",
         initials: "MP",
-        role: "Founder / Owner",
+        role: "Founder & Owner",
         label: "Commercial Direction",
         division: "Mukesh Art",
         image: mukeshPhoto,
